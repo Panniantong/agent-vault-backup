@@ -1,0 +1,29 @@
+# Binaries & databases
+*.sqlite
+*.db
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs
+*.log
+
+# Lock files
+*.lock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sync internals
+.vault-config
+.sync-status.json
+sync.sh
